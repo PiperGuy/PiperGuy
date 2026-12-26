@@ -1,140 +1,32 @@
-<div align="left">
-  <a href="https://twitter.com/PiperGuy_">
-    <img
-      src="https://img.shields.io/twitter/follow/PiperGuy_?label=Follow&style=social"
-      alt="Twitter"
-    />
-  </a>
-  <a href="https://www.linkedin.com/in/naveen-pandurangi/">
-    <img
-      src="https://img.shields.io/static/v1?logo=linkedin&style=flat-square&color=0072b1&label=LinkedIn&message=%E2%98%86"
-      alt="LinkedIn"
-    />
-  </a>
-</div>
+# Hi, I'm Naveen 👋
 
-# Hi there, I'm Naveen Pandurangi  👋 
+I'm a full-stack engineer in Bengaluru. I've been building web products for about seven years, mostly in small teams where you end up owning a thing from the first sketch to the 2 a.m. alert.
 
-## About me
+Right now I'm an SDE 3 at [Kim.cc](https://kim.cc), working on AI for customer support: reading old tickets and turning them into procedures, a graph-based workflow engine, helpdesk integrations, and the infrastructure under all of it.
 
-Full-stack developer (~7 years) who ships clean, maintainable code in fast-moving teams. I
-own web apps end to end architecture, UX polish, and release quality while going deep into backend
-services and infrastructure when needed. Currently at Kim.cc leading the engineering of an AI-powered
-customer support platform, building everything from helpdesk data ingestion pipelines and a knowledge
-mining engine to graph-based AI orchestration and full infra modernisation on AWS.
+I write at [piperguy.dev](https://piperguy.dev).
 
-## Skills
+## Things I'm building
 
-**Front-End:** React, Next.js, TypeScript, Redux, Jotai, Zustand, HTML, CSS, JavaScript, React Native
+- **[Drift](https://github.com/PiperGuy/drift)** is a desktop app that finds the `.env` files scattered across your folders and servers and shows you where they disagree. It runs locally, hides the values, and never syncs anything without asking you first.
+- **Gyan Theory** and **The Drink Therapy** are two side projects I'm working on away from work. Both are private repos for now.
 
-**Back-End:** Node.js, Express, Django, Flask, FastAPI, Python (tooling/CLI), Elasticsearch, Kafka,
-Redis, Microservices, REST API
+## Where I've been
 
-**AI/ML Infra:** LLM orchestration, RAG pipelines, graph-based workflow engines, AI observability
-(Langfuse)
+| When | Where | What I worked on |
+| --- | --- | --- |
+| Nov 2025 to now | **Kim.cc**, SDE 3 | AI customer support platform. Moved the backend from PM2 on EC2 to Docker on ECS, built the knowledge mining engine and the workflow engine |
+| Jun 2023 to Nov 2025 | **Inferless**, SDE 2 | Serverless GPU inference. Owned the Console front end from pilot to GA and wrote the Python CLI |
+| Feb 2021 to Jun 2023 | **Airtel Digital**, Senior Software Engineer | Customer experience platform for Airtel Business, including a rules and workflow builder. Highflier Award, 2022 |
+| Nov 2019 to Feb 2021 | **Betaflux**, Associate Software Engineer | Point-of-sale modules, a tour booking platform, and live video sessions on web and mobile |
+| Jun 2019 to Nov 2019 | **Tarento**, Trainee | My first job. HR tools in React and Spring Boot |
 
-**Cloud/DevOps:**  AWS (ECS, Fargate, VPC, RDS), GCP, Vercel, Docker, New Relic, Grafana
+B.E. in Computer Science, Vivekananda Institute of Technology (VTU), 2015 to 2019.
 
-**Testing/Quality:** Jest, React Testing Library, Storybook, Feature Flags, Posthog, A/B testing
+## What I reach for
 
+TypeScript, React and Next.js on the front. Node.js and Python (FastAPI, Django) on the back. Postgres, Redis, Kafka and Elasticsearch when the problem asks for them. AWS, GCP and Docker to run it, New Relic and Langfuse to find out why it broke.
 
-## Experience
+## Say hello
 
-**SDE 2 - Full-stack Engineer**
-
-KIM.CC, _Bengaluru, India_
-  ~ November 2025 - Present
-
-- Built an AI platform for ingesting and processing data from multiple helpdesk systems including
-Gorgias, Zoho Desk, and others, enabling unified customer support intelligence.
-- Migrated the entire backend infrastructure from legacy PM2-managed EC2 servers to fully
-Dockerised ECS deployments, improving reliability, scalability, and deployment velocity.
-- Architected and built the Knowledge Mining Engine a pipeline that reads past customer support
-tickets and generates Standard Operating Procedures (SOPs) to automate AI implementation for
-e-commerce clients.
-- Led SOC 2 compliance efforts on the cloud platform, migrating databases and services from
-public to private subnets and hardening server access controls.
-- Built a comprehensive alerting system across all servers and services using New Relic for
-infrastructure monitoring and Langfuse for AI observability.
-- Designed and implemented a graph-based workflow system for the AI orchestration engine,
-enabling flexible, auditable automation flows.
-
-
-**SDE 2 - Full-stack Engineer**
-
-INFERLESS, _Bengaluru, India_
-  ~ June 2023 - November 2025
-
-- Primary owner for the Inferless Console frontend.
-- Took it from Pilot to MVP to GA.
-- Set up architecture, state management, build/release flow, and a lightweight design system.
-- Helped convert Product Hunt feedback into iterative UX/DX improvements.
-- Authored the Python CLI used to deploy models, test locally with Inferless managed environments.
-- Focused on clear commands, errors, and docs so developers can self-serve.
-- Built internal tools that made shipping safer.
-- A publish workflow for new models and a load-testing harness that generates latency/throughput/error-rate/cold-start metrics with simple dashboards.
-- Contributed on the backend (auth, projects, model lifecycle, jobs/queues) to unlock onboarding features.
-
-
-
-**Senior Software Engineer**
-
-Airtel Digital, _Bengaluru, India_
-  ~ February 2021 - June 2023
-
-- Reduced the 80% cost of Responding to customer query by developing Customer Experience Management Platform for Airtel Business to deliver human experiences to every customer across Email/Social channels. Our agents listen to, route, engage with, analyze conversations, and provide support.
-- Revamped a multi-tenant platform across performance, state management, and security.
-- Built a rules/workflow builder that increased configurability
-- Created a reusable CRUD module that standardized patterns and reduced repetitive work across teams.
-- Paired closely with design, QA, and PM; owned releases and quality gates with instrumentation on latency and error rate.
-
-
-
-**Associate Software Engineer**
-
-Betaflux, _Bengaluru, India_
-  ~ November 2019 - February 2021
-
-- Implemented POS modules for APAC (React + Node.js on Cloud Functions) using microservice patterns.
-- Built a full-stack tour management platform that allows operators to create and customize tour packages while customers can search, filter, and book trips.
-- Worked on React web + React Native app using Jitsi for live, interactive influencer sessions.
-
-**Software Engineer Trainee**
-
-Tarento Group, _Bengaluru, India_
-  ~ June 2019 - November 2019
-
-- Built a React + Spring Boot HR/ops platform (leave, hours, salary deductions, analytics) with Kafka pipelines, Redis caching, and Elasticsearch storage
-- Built a data visualisation dashboard for a fitness app that tracks fitness related challenges and activities among corporate
-employees and teams.
-- Built the data export module for an Angular powered HR
-management web app
-
-## Personal Projects
-
-**Tulr.io** 
-
-All-in-one workflow platform replacing tools like Airtable, Calendly, Typeform, and Loom. Enabled users to seamlessly integrate videos, tables, forms, and calendars into a unified interface with powerful automation. Designed to empower non-technical users to create custom applications such as applicant tracking systems, email marketing workflows, and video-based pitches with minimal setup.  
-
-**Cyclops Editor**
-
-Built an open-source editor on top of DraftJS
-with custom plugins (table, mentions, etc..)
-support
-
-
-## Awards and Honors
-
-**The Highfier Award**, for exceptional contrubution and outstanding perfomance
-  ~ **Airtel**, 2022
-
-
-## Education
-
-**B.Eng in Computer Science**
-  ~ Bengaluru
-
-_VKIT, Visvesvaraya Technological University_
-  ~  2015 - 2019
-
-
+[piperguy.dev](https://piperguy.dev) · [LinkedIn](https://www.linkedin.com/in/naveen-pandurangi/) · [Twitter](https://twitter.com/PiperGuy_)
