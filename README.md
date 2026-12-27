@@ -16,7 +16,7 @@ I write at [piperguy.dev](https://piperguy.dev).
 | When | Where | What I worked on |
 | --- | --- | --- |
 | Nov 2025 to now | **Kim.cc**, SDE 3 | AI customer support platform. Moved the backend from PM2 on EC2 to Docker on ECS, built the knowledge mining engine and the workflow engine |
-| Jun 2023 to Nov 2025 | **Inferless**, SDE 2 | Serverless GPU inference. Owned the Console front end from pilot to GA and wrote the Python CLI |
+| Jun 2023 to Nov 2025 | **Inferless**, SDE 2 | Serverless GPU platform, full stack. Took the Console from pilot to GA, wrote most of the Python CLI, built Django API features, 4-bit model templates, and live log streaming on AWS |
 | Feb 2021 to Jun 2023 | **Airtel Digital**, Senior Software Engineer | Customer experience platform for Airtel Business, including a rules and workflow builder. Highflier Award, 2022 |
 | Nov 2019 to Feb 2021 | **Betaflux**, Associate Software Engineer | Point-of-sale modules, a tour booking platform, and live video sessions on web and mobile |
 | Jun 2019 to Nov 2019 | **Tarento**, Trainee | My first job. HR tools in React and Spring Boot |
